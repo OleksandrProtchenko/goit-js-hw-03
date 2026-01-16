@@ -1,4 +1,4 @@
-function filterArray(numbers = [], value = Number) {
+function filterArray(numbers = [], value) {
   const filteredNumbers = [];
   /* Варіант 1 */
   /* for (let i = 0; i < numbers.length; i += 1) {

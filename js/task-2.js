@@ -1,4 +1,4 @@
-function makeArray(firstarray = [], secondarray = [], maxLength = Number) {
+function makeArray(firstarray = [], secondarray = [], maxLength) {
   /* Варіант 1 */
   /* const newArr = [];
   newArr.push(...firstarray, ...secondarray);
